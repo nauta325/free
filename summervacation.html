@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026 여름방학 집중 특강 · 홍보은영어학원</title>
+<meta property="og:title" content="2026 여름방학 집중 특강 안내">
+<meta property="og:description" content="홍보은영어학원 · 초등 5·6학년 & 중등부 대상 · 방학 집중 특강 신청 안내">
+<meta property="og:type" content="website">
+<style>
+  :root {
+    --cream: #F7EFDE;
+    --cream-card: #FFFFFF;
+    --cream-soft: #FAF6EC;
+    --navy: #1E2B47;
+    --coral: #D9543C;
+    --gold: #BC8A30;
+    --ink: #33383F;
+    --muted: #8A8578;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', sans-serif;
+    background: var(--cream);
+    color: var(--ink);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    padding-bottom: 92px; /* space for sticky CTA */
+  }
+  .wrap { max-width: 480px; margin: 0 auto; padding: 0 20px; }
+
+  /* Hero */
+  .hero {
+    text-align: center;
+    padding: 42px 20px 30px;
+  }
+  .eyebrow {
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: var(--gold);
+    font-weight: 700;
+    margin-bottom: 14px;
+  }
+  .hero h1 {
+    font-size: 30px;
+    font-weight: 800;
+    color: var(--navy);
+    line-height: 1.3;
+    letter-spacing: -0.5px;
+  }
+  .hero h1 .accent { color: var(--coral); }
+  .hero .sub {
+    margin-top: 12px;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .rule {
+    width: 44px; height: 3px;
+    background: var(--navy);
+    margin: 22px auto 0;
+    border-radius: 2px;
+  }
+
+  /* Intro */
+  .intro {
+    font-size: 14px;
+    line-height: 1.85;
+    color: var(--ink);
+    margin: 26px 0;
+    text-align: center;
+  }
+  .intro b { color: var(--navy); font-weight: 700; }
+
+  /* Alert banner */
+  .alert {
+    background: var(--coral);
+    color: #fff;
+    border-radius: 14px;
+    padding: 18px 20px;
+    margin-bottom: 26px;
+  }
+  .alert .alert-title {
+    font-size: 14px; font-weight: 800; margin-bottom: 10px;
+    display: flex; align-items: center; gap: 6px;
+  }
+  .alert ul { list-style: none; }
+  .alert li {
+    font-size: 13px; line-height: 1.7; padding-left: 14px; position: relative;
+    margin-bottom: 6px;
+  }
+  .alert li:last-child { margin-bottom: 0; }
+  .alert li::before {
+    content: "·"; position: absolute; left: 2px; font-weight: 700;
+  }
+  .alert b { font-weight: 800; }
+
+  /* Section */
+  .section { margin-bottom: 28px; }
+  .label {
+    display: inline-block;
+    background: var(--navy);
+    color: var(--cream);
+    font-size: 12px; font-weight: 700;
+    padding: 6px 14px; border-radius: 6px;
+    margin-bottom: 14px;
+  }
+
+  /* Info cards */
+  .info-card {
+    background: var(--cream-card);
+    border-radius: 12px;
+    padding: 16px 18px;
+    border-left: 4px solid var(--gold);
+    font-size: 13.5px; line-height: 1.85;
+  }
+  .info-card + .info-card { margin-top: 12px; }
+  .info-card b { color: var(--navy); }
+  .info-card .hl { color: var(--coral); font-weight: 700; }
+  .info-card .small { font-size: 11.5px; color: var(--muted); }
+
+  /* Fee group */
+  .fee-group { margin-top: 8px; }
+  .fee-head {
+    font-size: 14px; font-weight: 800; color: var(--navy);
+    margin: 20px 0 12px;
+    display: flex; align-items: baseline; gap: 8px;
+  }
+  .fee-head .tag { font-size: 11px; font-weight: 400; color: var(--muted); }
+  .fee-table {
+    background: var(--cream-card);
+    border-radius: 12px;
+    overflow: hidden;
+  }
+  .fee-row {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr 1fr;
+    align-items: center;
+  }
+  .fee-row.head {
+    background: var(--navy);
+    color: var(--cream);
+    font-size: 11.5px; font-weight: 700;
+  }
+  .fee-row.head > div { padding: 10px 8px; text-align: center; }
+  .fee-row.head > div:first-child { text-align: left; padding-left: 16px; }
+  .fee-row.body { font-size: 13px; }
+  .fee-row.body:nth-child(even) { background: var(--cream-soft); }
+  .fee-row.body > div { padding: 11px 8px; text-align: center; }
+  .fee-row.body .sch { text-align: left; padding-left: 16px; font-weight: 700; color: var(--navy); }
+  .fee-row.body .amt { color: var(--ink); font-variant-numeric: tabular-nums; }
+
+  /* Example */
+  .example {
+    background: var(--cream-card);
+    border-radius: 12px;
+    padding: 15px 18px;
+    border-left: 4px solid var(--gold);
+    margin-top: 14px;
+    font-size: 12.5px; line-height: 1.8;
+  }
+  .example + .example { margin-top: 10px; }
+  .example .ex-title { font-weight: 800; color: var(--navy); margin-bottom: 5px; }
+  .example .hl { color: var(--coral); font-weight: 700; }
+
+  /* Notes */
+  .notes {
+    background: var(--cream-card);
+    border-left: 3px solid var(--coral);
+    border-radius: 10px;
+    padding: 15px 18px;
+    font-size: 12px; line-height: 1.85; color: #5a5850;
+    margin-top: 8px;
+  }
+  .notes p { margin-bottom: 6px; }
+  .notes p:last-child { margin-bottom: 0; }
+  .notes b { color: var(--navy); }
+  .notes .warn { color: var(--coral); font-weight: 700; }
+
+  /* Footer */
+  .foot {
+    text-align: center;
+    margin: 34px 0 20px;
+    padding-top: 22px;
+    border-top: 2px solid var(--navy);
+  }
+  .foot .sign { font-size: 15px; font-weight: 800; color: var(--navy); }
+  .foot .thx { font-size: 12px; color: var(--muted); margin-top: 5px; }
+
+  /* Sticky CTA */
+  .cta-bar {
+    position: fixed;
+    bottom: 0; left: 0; right: 0;
+    background: rgba(247,239,222,0.94);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border-top: 1px solid rgba(30,43,71,0.12);
+    padding: 14px 20px calc(14px + env(safe-area-inset-bottom));
+    z-index: 50;
+  }
+  .cta-inner { max-width: 480px; margin: 0 auto; }
+  .cta-btn {
+    display: flex; align-items: center; justify-content: center; gap: 8px;
+    width: 100%;
+    background: var(--coral);
+    color: #fff;
+    font-size: 16px; font-weight: 800;
+    padding: 16px;
+    border-radius: 12px;
+    text-decoration: none;
+    box-shadow: 0 6px 18px rgba(217,84,60,0.32);
+    transition: transform 0.12s ease, box-shadow 0.12s ease;
+  }
+  .cta-btn:active { transform: scale(0.98); box-shadow: 0 3px 10px rgba(217,84,60,0.28); }
+  .cta-note {
+    text-align: center; font-size: 11px; color: var(--muted); margin-top: 8px;
+  }
+
+  /* inline apply (mirrors sticky, for end of scroll) */
+  .apply-block {
+    background: var(--navy);
+    border-radius: 14px;
+    padding: 24px 20px;
+    text-align: center;
+    margin-top: 8px;
+  }
+  .apply-block .ab-title { color: var(--gold); font-size: 13px; font-weight: 800; margin-bottom: 8px; }
+  .apply-block .ab-text { color: var(--cream); font-size: 13px; line-height: 1.7; margin-bottom: 16px; }
+  .apply-block .ab-btn {
+    display: inline-block;
+    background: var(--coral); color: #fff;
+    font-size: 15px; font-weight: 800;
+    padding: 14px 40px; border-radius: 10px;
+    text-decoration: none;
+  }
+
+  @media (min-width: 500px) {
+    .hero h1 { font-size: 34px; }
+  }
+</style>
+</head>
+<body>
+
+  <div class="wrap">
+    <!-- HERO -->
+    <header class="hero">
+      <div class="eyebrow">구문정독 GRAMMAR SERIES</div>
+      <h1>2026 여름방학<br><span class="accent">집중 특강</span> 안내</h1>
+      <div class="sub">홍보은영어학원 · 초등 5·6학년 &amp; 중등부 대상</div>
+      <div class="rule"></div>
+    </header>
+
+    <!-- INTRO -->
+    <p class="intro">
+      무더운 여름, 아이들의 실력 향상을 위해 방학 기간 동안 <b>집중 특강</b>을 진행합니다.
+      정규 수업 대비 <b>1.5배 심화 수업</b>으로 학습량을 늘려, 학기 중 놓치기 쉬운 부분을 탄탄히 다집니다.
+    </p>
+
+    <!-- ALERT -->
+    <div class="alert">
+      <div class="alert-title">📌 꼭 확인해 주세요!</div>
+      <ul>
+        <li>아래 시간 <b>외에도 추가 수업이 가능</b>합니다. 더 많은 시간을 원하시면 학원으로 문의해 주세요.</li>
+        <li>방학 동안에는 <b>모든 요일 오후 1시부터 수업</b>이 진행됩니다. <b>선생님과 상의 후 일찍 등원 가능</b>하며, 반드시 사전에 시간을 조율해 주세요.</li>
+      </ul>
+    </div>
+
+    <!-- 운영 방식 -->
+    <div class="section">
+      <span class="label">특강 운영 방식</span>
+      <div class="info-card">
+        · <b>월·수·금반</b> — 회당 <span class="hl">2시간 → 3시간</span> 확대<br>
+        · <b>화·목반</b> — 주 1회 <span class="hl">추가 수업(3시간)</span> 편성
+      </div>
+    </div>
+
+    <!-- 기간 -->
+    <div class="section">
+      <span class="label">특강 기간</span>
+      <div class="info-card">
+        각 학교 <b>방학식 다음 날 ~ 개학식 전날</b><br>
+        <span class="small">단, 특강은 빨라도 7/20부터 시작<br>제헌절 7/17, 학원 방학 7/28~7/31, 광복절 8/15 제외</span>
+      </div>
+    </div>
+
+    <!-- 수업료 -->
+    <div class="section">
+      <span class="label">추가 수업료 안내</span>
+      <div class="info-card" style="border-left-color:var(--coral); margin-bottom:6px;">
+        정규 수업료 외 <span class="hl">아래 금액만</span> 추가로 청구됩니다.<br>
+        <span class="small">학교별 방학 기간에 따라 차등 적용</span>
+      </div>
+
+      <!-- 중등부 -->
+      <div class="fee-group">
+        <div class="fee-head">중등부 <span class="tag">정규 30만원</span></div>
+        <div class="fee-table">
+          <div class="fee-row head"><div>학교</div><div>월·수·금</div><div>화·목</div></div>
+          <div class="fee-row body"><div class="sch">오마중</div><div class="amt">160,000</div><div class="amt">150,000</div></div>
+          <div class="fee-row body"><div class="sch">발산중</div><div class="amt">120,000</div><div class="amt">110,000</div></div>
+          <div class="fee-row body"><div class="sch">신일중</div><div class="amt">120,000</div><div class="amt">110,000</div></div>
+          <div class="fee-row body"><div class="sch">대화중</div><div class="amt">50,000</div><div class="amt">30,000</div></div>
+          <div class="fee-row body"><div class="sch">한수중</div><div class="amt">50,000</div><div class="amt">70,000</div></div>
+          <div class="fee-row body"><div class="sch">저동중</div><div class="amt">50,000</div><div class="amt">70,000</div></div>
+        </div>
+      </div>
+
+      <!-- 초등부 -->
+      <div class="fee-group">
+        <div class="fee-head">초등부 5·6학년 <span class="tag">정규 24만원</span></div>
+        <div class="fee-table">
+          <div class="fee-row head"><div>학교</div><div>월·수·금</div><div>화·목</div></div>
+          <div class="fee-row body"><div class="sch">오마초</div><div class="amt">90,000</div><div class="amt">90,000</div></div>
+          <div class="fee-row body"><div class="sch">강선초</div><div class="amt">90,000</div><div class="amt">90,000</div></div>
+          <div class="fee-row body"><div class="sch">문화초</div><div class="amt">70,000</div><div class="amt">90,000</div></div>
+          <div class="fee-row body"><div class="sch">문촌초</div><div class="amt">70,000</div><div class="amt">90,000</div></div>
+          <div class="fee-row body"><div class="sch">신촌초</div><div class="amt">80,000</div><div class="amt">90,000</div></div>
+          <div class="fee-row body"><div class="sch">신일초</div><div class="amt">80,000</div><div class="amt">60,000</div></div>
+          <div class="fee-row body"><div class="sch">상탄초</div><div class="amt">90,000</div><div class="amt">90,000</div></div>
+        </div>
+      </div>
+
+      <!-- 예시 -->
+      <div class="example">
+        <div class="ex-title">예시) 발산중 (방학식 7/21 · 개학식 8/18)</div>
+        · 월·수·금반 — <span class="hl">10회</span> 등원, 회당 1시간씩 <span class="hl">총 +10시간</span><br>
+        · 화·목반 — <span class="hl">3회</span> 추가(회당 3시간), <span class="hl">총 +9시간</span>
+      </div>
+      <div class="example">
+        <div class="ex-title">예시) 오마중 (방학식 7/15 → 특강 7/20 시작 · 개학식 8/24)</div>
+        · 월·수·금반 — <span class="hl">13회</span> 등원, 회당 1시간씩 <span class="hl">총 +13시간</span><br>
+        · 화·목반 — <span class="hl">4회</span> 추가(회당 3시간), <span class="hl">총 +12시간</span>
+      </div>
+    </div>
+
+    <!-- NOTES -->
+    <div class="notes">
+      <p>※ 특강은 <span class="warn">보강이 진행되지 않습니다.</span> 다만 부득이하게 결석하는 경우, <b>방학 전 미리 빠지는 날을 파악하여 해당 금액을 조정</b>해 드립니다.</p>
+      <p>※ 특강 수업료는 <b>방학 전 별도 청구</b>되며, 자세한 시간표는 개별 안내드립니다.</p>
+    </div>
+
+    <!-- APPLY BLOCK -->
+    <div class="section" style="margin-top:28px;">
+      <div class="apply-block">
+        <div class="ab-title">■ 수강 신청 안내</div>
+        <div class="ab-text">
+          수강을 원하시는 분은 아래 버튼을 눌러<br>신청서를 작성해 주세요.<br>
+          <span style="font-size:11.5px; color:var(--gold);">정원이 조기 마감될 수 있으니 서둘러 신청 부탁드립니다.</span>
+        </div>
+        <a class="ab-btn" href="https://forms.gle/vTGu2xkE47nnGw4ZA" target="_blank" rel="noopener">신청서 작성하기</a>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="foot">
+      <div class="sign">홍보은영어학원 드림</div>
+      <div class="thx">감사합니다.</div>
+    </div>
+  </div>
+
+  <!-- STICKY CTA -->
+  <div class="cta-bar">
+    <div class="cta-inner">
+      <a class="cta-btn" href="https://forms.gle/vTGu2xkE47nnGw4ZA" target="_blank" rel="noopener">
+        여름방학 특강 신청하기 →
+      </a>
+      <div class="cta-note">클릭하면 구글 신청서로 이동합니다</div>
+    </div>
+  </div>
+
+</body>
+</html>
