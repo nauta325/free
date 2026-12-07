@@ -1,0 +1,55 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; font-size: 18px; background: #faf7f2; color: #222; padding-bottom: 80px; }
+header { position: sticky; top: 0; z-index: 5; background: #c0392b; color: #fff; padding: 12px 16px; display: flex; justify-content: space-between; align-items: center; }
+header h1 { font-size: 20px; margin: 0; }
+.sync { font-size: 12px; opacity: .85; }
+main { padding: 12px; max-width: 640px; margin: 0 auto; }
+.tab { display: none; }
+.tab.active { display: block; }
+.card { background: #fff; border-radius: 14px; padding: 14px 16px; margin-bottom: 12px; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+h2 { font-size: 19px; margin: 0 0 10px; }
+ol, ul { padding-left: 22px; line-height: 1.55; }
+li { margin-bottom: 6px; }
+label { display: block; font-size: 14px; color: #666; margin: 10px 0 4px; }
+input, select { width: 100%; font-size: 18px; padding: 10px; border: 1px solid #ddd; border-radius: 10px; background: #fff; }
+.btn { background: #c0392b; color: #fff; border: 0; border-radius: 10px; padding: 10px 16px; font-size: 16px; cursor: pointer; text-decoration: none; display: inline-block; }
+.btn.ghost { background: #eee; color: #333; }
+.btn.small { padding: 6px 10px; font-size: 14px; }
+.btn.wide { width: 100%; margin-top: 12px; }
+.hint { font-size: 14px; color: #777; }
+nav { position: fixed; bottom: 0; left: 0; right: 0; display: flex; background: #fff; border-top: 1px solid #ddd; padding-bottom: env(safe-area-inset-bottom); }
+nav button { flex: 1; border: 0; background: none; padding: 8px 0; font-size: 22px; color: #999; }
+nav button span { display: block; font-size: 12px; }
+nav button.on { color: #c0392b; }
+.daybar { display: flex; gap: 6px; overflow-x: auto; margin-bottom: 12px; }
+.daybar button { flex: 0 0 auto; border: 1px solid #ddd; background: #fff; border-radius: 20px; padding: 8px 14px; font-size: 15px; }
+.daybar button.on { background: #c0392b; color: #fff; border-color: #c0392b; }
+.item { background: #fff; border-radius: 14px; padding: 12px 14px; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+.item .top { display: flex; gap: 10px; align-items: center; }
+.item .time { font-weight: 700; color: #c0392b; min-width: 54px; }
+.item .name { font-weight: 600; flex: 1; }
+.item .sub { font-size: 14px; color: #666; margin-top: 4px; }
+.item .acts { display: flex; gap: 6px; margin-top: 8px; flex-wrap: wrap; }
+.move { text-align: center; margin: 6px 0; }
+.move a { font-size: 15px; color: #1a5fb4; text-decoration: none; background: #e8f0fb; padding: 6px 12px; border-radius: 16px; display: inline-block; }
+.empty { text-align: center; color: #999; padding: 30px 0; }
+.filters { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 8px; }
+.filters button { border: 1px solid #ddd; background: #fff; border-radius: 16px; padding: 6px 12px; font-size: 14px; }
+.filters button.on { background: #333; color: #fff; }
+.place { background: #fff; border-radius: 14px; padding: 12px 14px; margin-bottom: 10px; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+.place .name { font-weight: 700; }
+.place .meta { font-size: 14px; color: #666; margin: 4px 0; }
+.place .note { font-size: 14px; color: #b9770e; }
+.place .acts { display: flex; gap: 6px; margin-top: 8px; }
+.badge { font-size: 12px; background: #f3e5e3; color: #c0392b; border-radius: 8px; padding: 2px 6px; margin-left: 4px; }
+.rate { font-size: 16px; font-weight: 600; margin-bottom: 4px; }
+.quick { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+.quick button { border: 1px solid #ddd; background: #fff; border-radius: 10px; padding: 8px 10px; font-size: 14px; }
+.checks { list-style: none; padding-left: 0; }
+.checks label { display: flex; gap: 10px; align-items: flex-start; color: #222; font-size: 16px; margin: 0; }
+.checks input { width: 22px; height: 22px; flex: 0 0 auto; margin-top: 2px; }
+dialog { border: 0; border-radius: 16px; width: min(92vw, 420px); padding: 18px; }
+dialog h3 { margin: 0; }
+.row { display: flex; gap: 8px; justify-content: flex-end; margin-top: 16px; }
+details { margin-top: 16px; }
+summary { color: #666; font-size: 15px; }
